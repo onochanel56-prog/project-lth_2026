@@ -1,0 +1,15 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Notification extends Model
+{
+    //
+    // ເພີ່ມແຖວນີ້ເຂົ້າໄປ
+    protected $fillable = [
+        'message',
+        'is_active',
+    ];
+}
